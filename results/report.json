@@ -1,0 +1,44 @@
+{
+  "dataset": "sklearn bundled digits",
+  "hardware": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch_version": "2.15.0+cpu",
+  "threads": 1,
+  "warmup": 20,
+  "timed_repeats": 100,
+  "measurement": "CPU batch-one forward only; excludes preprocessing; dense serialized state_dict size, no peak RAM claim",
+  "candidates": {
+    "fp32": {
+      "accuracy": 0.9644444584846497,
+      "state_dict_bytes": 21469,
+      "batch_size": 1,
+      "latency_ms_p50": 0.015050000000000001,
+      "latency_ms_p95": 0.019944999999999997,
+      "serial_samples_per_second": 60727.51563733528
+    },
+    "int8": {
+      "accuracy": 0.9599999785423279,
+      "state_dict_bytes": 8589,
+      "batch_size": 1,
+      "latency_ms_p50": 0.13140000000000002,
+      "latency_ms_p95": 0.20613999999999982,
+      "serial_samples_per_second": 6874.127845029662
+    },
+    "pruned_dense": {
+      "accuracy": 0.9355555772781372,
+      "state_dict_bytes": 21533,
+      "batch_size": 1,
+      "latency_ms_p50": 0.0149,
+      "latency_ms_p95": 0.0156,
+      "serial_samples_per_second": 66150.69127472382
+    },
+    "student": {
+      "accuracy": 0.9577777981758118,
+      "state_dict_bytes": 7069,
+      "batch_size": 1,
+      "latency_ms_p50": 0.0146,
+      "latency_ms_p95": 0.0152,
+      "serial_samples_per_second": 67303.8093956118
+    }
+  }
+}
